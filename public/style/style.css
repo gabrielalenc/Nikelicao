@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    overflow-x: hidden; 
+}
+header {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+.imagem {
+    margin-right: 380px;
+    margin-top: 10px;
+}
+.titulo {
+    text-align: center;
+    margin-left: 10px;
+}
+img {
+    width: 45px;
+}
+.link {
+    text-align: center;
+    margin-right: 620px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 10px;
+    margin-top: -20px;
+}
+.formulario {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-right: -37px;
+}
+.senha {
+    margin-top: 10px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-right: -37px;
+}
+input {
+    width: 500px;
+    height: 50px;
+    border-radius: 10px;
+    border: solid 1px;
+}
+input::placeholder{
+    padding: 10px;
+}
+.descricao {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.descricao h3 {
+    margin-right: 7px;
+    font-size: 16px;
+    color: gray;
+}
+.link p {
+    margin-left: 250px;
+}
+.paragrafo {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-right: 350px;
+    margin-top: 10px;
+    font-size: 14px;
+    }
+a {
+    text-decoration: none;
+    color: rgb(115, 109, 109);
+}
+.botao {
+    align-items: center;
+    justify-content: right;
+    display: flex;
+    align-items: center;
+    margin-right: 330px;
+}
+button {
+    background-color: black;
+    border-radius: 25px;
+    width: 150px;
+    height: 45px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+}
+span {
+    margin-right: 350px;
+}
+.criar {
+    margin-top: 10px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin-right: 290px;
+}
+.criar a {
+    color: black;
+    font-size: 14px;
+}
+.rodape{
+    margin-top: 15px;
+    background-color: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 13px;
+}
+.links-footer{
+    margin-top: 8px;
+}
+.links-footer a{
+    color: #aaa;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+.links-footer a:hover{
+    color: white;
+}
+
